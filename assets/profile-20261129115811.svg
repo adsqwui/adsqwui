@@ -47,18 +47,18 @@ text{font-family:'JBM',ui-monospace,Menlo,Consolas,monospace;font-size:13px;whit
 <line x1="666.5" x2="666.5" y1="323.0" y2="367.0" stroke="#3a3d44"/>
 <text x="30.0" y="409.0" class="ln" style="animation-delay:1.30s"><tspan fill="#2bd2e3" font-weight="700">activity</tspan><tspan fill="#3a3d44"> ───────────────────────────────────────────────────────────────────────────────────────</tspan><tspan fill="#8b8f98"> last 12 months</tspan></text>
 <text x="65.2" y="443.0" class="ln" style="animation-delay:1.35s"><tspan fill="#8b8f98">nov</tspan></text>
-<text x="94.2" y="443.0" class="ln" style="animation-delay:1.35s"><tspan fill="#8b8f98">dec</tspan></text>
-<text x="152.2" y="443.0" class="ln" style="animation-delay:1.35s"><tspan fill="#8b8f98">jan</tspan></text>
-<text x="210.2" y="443.0" class="ln" style="animation-delay:1.35s"><tspan fill="#8b8f98">feb</tspan></text>
-<text x="268.2" y="443.0" class="ln" style="animation-delay:1.35s"><tspan fill="#8b8f98">mar</tspan></text>
-<text x="340.7" y="443.0" class="ln" style="animation-delay:1.35s"><tspan fill="#8b8f98">apr</tspan></text>
-<text x="398.7" y="443.0" class="ln" style="animation-delay:1.35s"><tspan fill="#8b8f98">may</tspan></text>
-<text x="471.2" y="443.0" class="ln" style="animation-delay:1.35s"><tspan fill="#8b8f98">jun</tspan></text>
-<text x="529.2" y="443.0" class="ln" style="animation-delay:1.35s"><tspan fill="#8b8f98">jul</tspan></text>
-<text x="587.2" y="443.0" class="ln" style="animation-delay:1.35s"><tspan fill="#8b8f98">aug</tspan></text>
-<text x="659.7" y="443.0" class="ln" style="animation-delay:1.35s"><tspan fill="#8b8f98">sep</tspan></text>
-<text x="717.7" y="443.0" class="ln" style="animation-delay:1.35s"><tspan fill="#8b8f98">oct</tspan></text>
-<text x="775.7" y="443.0" class="ln" style="animation-delay:1.35s"><tspan fill="#8b8f98">nov</tspan></text>
+<text x="79.7" y="443.0" class="ln" style="animation-delay:1.35s"><tspan fill="#8b8f98">dec</tspan></text>
+<text x="137.7" y="443.0" class="ln" style="animation-delay:1.35s"><tspan fill="#8b8f98">jan</tspan></text>
+<text x="195.7" y="443.0" class="ln" style="animation-delay:1.35s"><tspan fill="#8b8f98">feb</tspan></text>
+<text x="253.7" y="443.0" class="ln" style="animation-delay:1.35s"><tspan fill="#8b8f98">mar</tspan></text>
+<text x="326.2" y="443.0" class="ln" style="animation-delay:1.35s"><tspan fill="#8b8f98">apr</tspan></text>
+<text x="384.2" y="443.0" class="ln" style="animation-delay:1.35s"><tspan fill="#8b8f98">may</tspan></text>
+<text x="456.7" y="443.0" class="ln" style="animation-delay:1.35s"><tspan fill="#8b8f98">jun</tspan></text>
+<text x="514.7" y="443.0" class="ln" style="animation-delay:1.35s"><tspan fill="#8b8f98">jul</tspan></text>
+<text x="572.7" y="443.0" class="ln" style="animation-delay:1.35s"><tspan fill="#8b8f98">aug</tspan></text>
+<text x="645.2" y="443.0" class="ln" style="animation-delay:1.35s"><tspan fill="#8b8f98">sep</tspan></text>
+<text x="703.2" y="443.0" class="ln" style="animation-delay:1.35s"><tspan fill="#8b8f98">oct</tspan></text>
+<text x="761.2" y="443.0" class="ln" style="animation-delay:1.35s"><tspan fill="#8b8f98">nov</tspan></text>
 <text x="30.0" y="478.0" class="ln" style="animation-delay:1.35s"><tspan fill="#8b8f98">mon</tspan></text>
 <text x="30.0" y="509.0" class="ln" style="animation-delay:1.35s"><tspan fill="#8b8f98">wed</tspan></text>
 <text x="30.0" y="540.0" class="ln" style="animation-delay:1.35s"><tspan fill="#8b8f98">fri</tspan></text>
@@ -259,14 +259,14 @@ text{font-family:'JBM',ui-monospace,Menlo,Consolas,monospace;font-size:13px;whit
 <text x="456.7" y="540.0" class="ln" fill="#8b8f98" fill-opacity="0.5" style="font-size:10px;animation-delay:1.72s"> ·</text>
 <text x="456.7" y="555.5" class="ln" fill="#8b8f98" fill-opacity="0.5" style="font-size:10px;animation-delay:1.72s"> ·</text>
 <text x="471.2" y="462.5" class="ln" fill="#8b8f98" fill-opacity="0.5" style="font-size:10px;animation-delay:1.74s"> ·</text>
-<text x="471.2" y="478.0" class="ln" fill="#8b8f98" fill-opacity="0.5" style="font-size:10px;animation-delay:1.74s"> ·</text>
+<text x="471.2" y="478.0" class="ln" fill="#2bd2e3" fill-opacity="0.55" style="font-size:10px;animation-delay:1.74s">░░</text>
 <text x="471.2" y="493.5" class="ln" fill="#8b8f98" fill-opacity="0.5" style="font-size:10px;animation-delay:1.74s"> ·</text>
 <text x="471.2" y="509.0" class="ln" fill="#8b8f98" fill-opacity="0.5" style="font-size:10px;animation-delay:1.74s"> ·</text>
 <text x="471.2" y="524.5" class="ln" fill="#8b8f98" fill-opacity="0.5" style="font-size:10px;animation-delay:1.74s"> ·</text>
 <text x="471.2" y="540.0" class="ln" fill="#8b8f98" fill-opacity="0.5" style="font-size:10px;animation-delay:1.74s"> ·</text>
 <text x="471.2" y="555.5" class="ln" fill="#8b8f98" fill-opacity="0.5" style="font-size:10px;animation-delay:1.74s"> ·</text>
 <text x="485.7" y="462.5" class="ln" fill="#8b8f98" fill-opacity="0.5" style="font-size:10px;animation-delay:1.75s"> ·</text>
-<text x="485.7" y="478.0" class="ln" fill="#2bd2e3" fill-opacity="0.55" style="font-size:10px;animation-delay:1.75s">░░</text>
+<text x="485.7" y="478.0" class="ln" fill="#8b8f98" fill-opacity="0.5" style="font-size:10px;animation-delay:1.75s"> ·</text>
 <text x="485.7" y="493.5" class="ln" fill="#8b8f98" fill-opacity="0.5" style="font-size:10px;animation-delay:1.75s"> ·</text>
 <text x="485.7" y="509.0" class="ln" fill="#8b8f98" fill-opacity="0.5" style="font-size:10px;animation-delay:1.75s"> ·</text>
 <text x="485.7" y="524.5" class="ln" fill="#8b8f98" fill-opacity="0.5" style="font-size:10px;animation-delay:1.75s"> ·</text>
@@ -385,15 +385,15 @@ text{font-family:'JBM',ui-monospace,Menlo,Consolas,monospace;font-size:13px;whit
 <text x="717.7" y="540.0" class="ln" fill="#8b8f98" fill-opacity="0.5" style="font-size:10px;animation-delay:1.94s"> ·</text>
 <text x="717.7" y="555.5" class="ln" fill="#8b8f98" fill-opacity="0.5" style="font-size:10px;animation-delay:1.94s"> ·</text>
 <text x="732.2" y="462.5" class="ln" fill="#8b8f98" fill-opacity="0.5" style="font-size:10px;animation-delay:1.95s"> ·</text>
-<text x="732.2" y="478.0" class="ln" fill="#8b8f98" fill-opacity="0.5" style="font-size:10px;animation-delay:1.95s"> ·</text>
-<text x="732.2" y="493.5" class="ln" fill="#8b8f98" fill-opacity="0.5" style="font-size:10px;animation-delay:1.95s"> ·</text>
+<text x="732.2" y="478.0" class="ln" fill="#2bd2e3" fill-opacity="0.75" style="font-size:10px;animation-delay:1.95s">▒▒</text>
+<text x="732.2" y="493.5" class="ln" fill="#2bd2e3" fill-opacity="0.9" style="font-size:10px;animation-delay:1.95s">▓▓</text>
 <text x="732.2" y="509.0" class="ln" fill="#8b8f98" fill-opacity="0.5" style="font-size:10px;animation-delay:1.95s"> ·</text>
 <text x="732.2" y="524.5" class="ln" fill="#8b8f98" fill-opacity="0.5" style="font-size:10px;animation-delay:1.95s"> ·</text>
 <text x="732.2" y="540.0" class="ln" fill="#8b8f98" fill-opacity="0.5" style="font-size:10px;animation-delay:1.95s"> ·</text>
 <text x="732.2" y="555.5" class="ln" fill="#8b8f98" fill-opacity="0.5" style="font-size:10px;animation-delay:1.95s"> ·</text>
 <text x="746.7" y="462.5" class="ln" fill="#8b8f98" fill-opacity="0.5" style="font-size:10px;animation-delay:1.96s"> ·</text>
-<text x="746.7" y="478.0" class="ln" fill="#2bd2e3" fill-opacity="0.75" style="font-size:10px;animation-delay:1.96s">▒▒</text>
-<text x="746.7" y="493.5" class="ln" fill="#2bd2e3" fill-opacity="0.9" style="font-size:10px;animation-delay:1.96s">▓▓</text>
+<text x="746.7" y="478.0" class="ln" fill="#8b8f98" fill-opacity="0.5" style="font-size:10px;animation-delay:1.96s"> ·</text>
+<text x="746.7" y="493.5" class="ln" fill="#8b8f98" fill-opacity="0.5" style="font-size:10px;animation-delay:1.96s"> ·</text>
 <text x="746.7" y="509.0" class="ln" fill="#8b8f98" fill-opacity="0.5" style="font-size:10px;animation-delay:1.96s"> ·</text>
 <text x="746.7" y="524.5" class="ln" fill="#8b8f98" fill-opacity="0.5" style="font-size:10px;animation-delay:1.96s"> ·</text>
 <text x="746.7" y="540.0" class="ln" fill="#8b8f98" fill-opacity="0.5" style="font-size:10px;animation-delay:1.96s"> ·</text>
@@ -401,38 +401,32 @@ text{font-family:'JBM',ui-monospace,Menlo,Consolas,monospace;font-size:13px;whit
 <text x="761.2" y="462.5" class="ln" fill="#8b8f98" fill-opacity="0.5" style="font-size:10px;animation-delay:1.98s"> ·</text>
 <text x="761.2" y="478.0" class="ln" fill="#8b8f98" fill-opacity="0.5" style="font-size:10px;animation-delay:1.98s"> ·</text>
 <text x="761.2" y="493.5" class="ln" fill="#8b8f98" fill-opacity="0.5" style="font-size:10px;animation-delay:1.98s"> ·</text>
-<text x="761.2" y="509.0" class="ln" fill="#8b8f98" fill-opacity="0.5" style="font-size:10px;animation-delay:1.98s"> ·</text>
+<text x="761.2" y="509.0" class="ln" fill="#2bd2e3" fill-opacity="0.55" style="font-size:10px;animation-delay:1.98s">░░</text>
 <text x="761.2" y="524.5" class="ln" fill="#8b8f98" fill-opacity="0.5" style="font-size:10px;animation-delay:1.98s"> ·</text>
 <text x="761.2" y="540.0" class="ln" fill="#8b8f98" fill-opacity="0.5" style="font-size:10px;animation-delay:1.98s"> ·</text>
-<text x="761.2" y="555.5" class="ln" fill="#8b8f98" fill-opacity="0.5" style="font-size:10px;animation-delay:1.98s"> ·</text>
+<text x="761.2" y="555.5" class="ln" fill="#2bd2e3" fill-opacity="0.55" style="font-size:10px;animation-delay:1.98s">░░</text>
 <text x="775.7" y="462.5" class="ln" fill="#8b8f98" fill-opacity="0.5" style="font-size:10px;animation-delay:1.99s"> ·</text>
 <text x="775.7" y="478.0" class="ln" fill="#8b8f98" fill-opacity="0.5" style="font-size:10px;animation-delay:1.99s"> ·</text>
 <text x="775.7" y="493.5" class="ln" fill="#8b8f98" fill-opacity="0.5" style="font-size:10px;animation-delay:1.99s"> ·</text>
-<text x="775.7" y="509.0" class="ln" fill="#2bd2e3" fill-opacity="0.55" style="font-size:10px;animation-delay:1.99s">░░</text>
+<text x="775.7" y="509.0" class="ln" fill="#8b8f98" fill-opacity="0.5" style="font-size:10px;animation-delay:1.99s"> ·</text>
 <text x="775.7" y="524.5" class="ln" fill="#8b8f98" fill-opacity="0.5" style="font-size:10px;animation-delay:1.99s"> ·</text>
 <text x="775.7" y="540.0" class="ln" fill="#8b8f98" fill-opacity="0.5" style="font-size:10px;animation-delay:1.99s"> ·</text>
-<text x="775.7" y="555.5" class="ln" fill="#2bd2e3" fill-opacity="0.55" style="font-size:10px;animation-delay:1.99s">░░</text>
+<text x="775.7" y="555.5" class="ln" fill="#8b8f98" fill-opacity="0.5" style="font-size:10px;animation-delay:1.99s"> ·</text>
 <text x="790.2" y="462.5" class="ln" fill="#8b8f98" fill-opacity="0.5" style="font-size:10px;animation-delay:2.00s"> ·</text>
 <text x="790.2" y="478.0" class="ln" fill="#8b8f98" fill-opacity="0.5" style="font-size:10px;animation-delay:2.00s"> ·</text>
-<text x="790.2" y="493.5" class="ln" fill="#8b8f98" fill-opacity="0.5" style="font-size:10px;animation-delay:2.00s"> ·</text>
-<text x="790.2" y="509.0" class="ln" fill="#8b8f98" fill-opacity="0.5" style="font-size:10px;animation-delay:2.00s"> ·</text>
-<text x="790.2" y="524.5" class="ln" fill="#8b8f98" fill-opacity="0.5" style="font-size:10px;animation-delay:2.00s"> ·</text>
-<text x="790.2" y="540.0" class="ln" fill="#8b8f98" fill-opacity="0.5" style="font-size:10px;animation-delay:2.00s"> ·</text>
+<text x="790.2" y="493.5" class="ln" fill="#2bd2e3" fill-opacity="0.55" style="font-size:10px;animation-delay:2.00s">░░</text>
+<text x="790.2" y="509.0" class="ln" fill="#2bd2e3" fill-opacity="1" style="font-size:10px;animation-delay:2.00s">██</text>
+<text x="790.2" y="524.5" class="ln" fill="#2bd2e3" fill-opacity="0.9" style="font-size:10px;animation-delay:2.00s">▓▓</text>
+<text x="790.2" y="540.0" class="ln" fill="#2bd2e3" fill-opacity="1" style="font-size:10px;animation-delay:2.00s">██</text>
 <text x="790.2" y="555.5" class="ln" fill="#8b8f98" fill-opacity="0.5" style="font-size:10px;animation-delay:2.00s"> ·</text>
-<text x="804.7" y="462.5" class="ln" fill="#8b8f98" fill-opacity="0.5" style="font-size:10px;animation-delay:2.01s"> ·</text>
-<text x="804.7" y="478.0" class="ln" fill="#8b8f98" fill-opacity="0.5" style="font-size:10px;animation-delay:2.01s"> ·</text>
-<text x="804.7" y="493.5" class="ln" fill="#2bd2e3" fill-opacity="0.55" style="font-size:10px;animation-delay:2.01s">░░</text>
-<text x="804.7" y="509.0" class="ln" fill="#2bd2e3" fill-opacity="1" style="font-size:10px;animation-delay:2.01s">██</text>
+<text x="804.7" y="462.5" class="ln" fill="#2bd2e3" fill-opacity="0.75" style="font-size:10px;animation-delay:2.01s">▒▒</text>
+<text x="804.7" y="478.0" class="ln" fill="#2bd2e3" fill-opacity="0.75" style="font-size:10px;animation-delay:2.01s">▒▒</text>
+<text x="804.7" y="493.5" class="ln" fill="#2bd2e3" fill-opacity="1" style="font-size:10px;animation-delay:2.01s">██</text>
+<text x="804.7" y="509.0" class="ln" fill="#2bd2e3" fill-opacity="0.9" style="font-size:10px;animation-delay:2.01s">▓▓</text>
 <text x="804.7" y="524.5" class="ln" fill="#2bd2e3" fill-opacity="0.9" style="font-size:10px;animation-delay:2.01s">▓▓</text>
-<text x="804.7" y="540.0" class="ln" fill="#2bd2e3" fill-opacity="1" style="font-size:10px;animation-delay:2.01s">██</text>
-<text x="804.7" y="555.5" class="ln" fill="#8b8f98" fill-opacity="0.5" style="font-size:10px;animation-delay:2.01s"> ·</text>
-<text x="819.2" y="462.5" class="ln" fill="#2bd2e3" fill-opacity="0.75" style="font-size:10px;animation-delay:2.02s">▒▒</text>
-<text x="819.2" y="478.0" class="ln" fill="#2bd2e3" fill-opacity="0.75" style="font-size:10px;animation-delay:2.02s">▒▒</text>
-<text x="819.2" y="493.5" class="ln" fill="#2bd2e3" fill-opacity="1" style="font-size:10px;animation-delay:2.02s">██</text>
-<text x="819.2" y="509.0" class="ln" fill="#2bd2e3" fill-opacity="0.9" style="font-size:10px;animation-delay:2.02s">▓▓</text>
-<text x="819.2" y="524.5" class="ln" fill="#2bd2e3" fill-opacity="0.9" style="font-size:10px;animation-delay:2.02s">▓▓</text>
-<text x="819.2" y="540.0" class="ln" fill="#8b8f98" fill-opacity="0.5" style="font-size:10px;animation-delay:2.02s"> ·</text>
-<text x="819.2" y="555.5" class="ln" fill="#2bd2e3" fill-opacity="0.75" style="font-size:10px;animation-delay:2.02s">▒▒</text>
+<text x="804.7" y="540.0" class="ln" fill="#8b8f98" fill-opacity="0.5" style="font-size:10px;animation-delay:2.01s"> ·</text>
+<text x="804.7" y="555.5" class="ln" fill="#2bd2e3" fill-opacity="0.75" style="font-size:10px;animation-delay:2.01s">▒▒</text>
+<text x="819.2" y="462.5" class="ln" fill="#8b8f98" fill-opacity="0.5" style="font-size:10px;animation-delay:2.02s"> ·</text>
 <text x="900.0" y="581.5" class="ln" text-anchor="end" style="animation-delay:2.10s"><tspan fill="#8b8f98">less </tspan><tspan fill="#8b8f98">·</tspan><tspan fill="#2bd2e3"> ░</tspan><tspan fill="#2bd2e3"> ▒</tspan><tspan fill="#2bd2e3"> ▓</tspan><tspan fill="#2bd2e3"> █</tspan><tspan fill="#8b8f98"> more</tspan></text>
 <text x="30.0" y="621.5" class="ln" style="animation-delay:2.20s"><tspan fill="#2bd2e3" font-weight="700">projects</tspan><tspan fill="#3a3d44"> ───────────────────────────────────────────────────────────────────────────────────────────────</tspan><tspan fill="#8b8f98"> pinned</tspan></text>
 <text x="30.0" y="655.5" class="ln" style="animation-delay:2.30s"><tspan fill="#2bd2e3">  </tspan><tspan fill="#2bd2e3" font-weight="700">case-14       </tspan><tspan fill="#e6e6e6">LCT-2026 case 14: AI presentation designer (VK Tech)</tspan></text>
@@ -443,11 +437,11 @@ text{font-family:'JBM',ui-monospace,Menlo,Consolas,monospace;font-size:13px;whit
 <text x="162.6" y="722.5" class="ln" style="animation-delay:2.38s"><tspan fill="#8b8f98">contributor · awesome-dsh-plugin · pushed today</tspan></text>
 <text x="30.0" y="751.5" class="ln" style="animation-delay:2.46s"><tspan fill="#2bd2e3">  </tspan><tspan fill="#2bd2e3" font-weight="700">bitrix24-mcp  </tspan><tspan fill="#e6e6e6">Secure MCP server for any Bitrix24 portal: tasks, checklists, comments, files and ch…</tspan></text>
 <text x="900.0" y="751.5" class="ln" text-anchor="end" style="animation-delay:2.46s"><tspan fill="#e5c07b">Python</tspan></text>
-<text x="162.6" y="770.5" class="ln" style="animation-delay:2.46s"><tspan fill="#8b8f98">own · pushed 2d ago</tspan></text>
+<text x="162.6" y="770.5" class="ln" style="animation-delay:2.46s"><tspan fill="#8b8f98">own · pushed 3d ago</tspan></text>
 <text x="30.0" y="799.5" class="ln" style="animation-delay:2.54s"><tspan fill="#2bd2e3">  </tspan><tspan fill="#2bd2e3" font-weight="700">telegram-mcp  </tspan><tspan fill="#e6e6e6">MCP server that gives an AI agent a Telegram account: chats, groups, channels, voice…</tspan></text>
 <text x="900.0" y="799.5" class="ln" text-anchor="end" style="animation-delay:2.54s"><tspan fill="#e5c07b">Python</tspan></text>
-<text x="162.6" y="818.5" class="ln" style="animation-delay:2.54s"><tspan fill="#8b8f98">own · pushed 2d ago</tspan></text>
+<text x="162.6" y="818.5" class="ln" style="animation-delay:2.54s"><tspan fill="#8b8f98">own · pushed 3d ago</tspan></text>
 <text x="30.0" y="851.5" class="ln" style="animation-delay:2.70s"><tspan fill="#3a3d44">───────────────────────────────────────────────────────────────────────────────────────────────────────────────</tspan></text>
 <text x="30.0" y="875.5" class="ln" style="animation-delay:2.75s"><tspan fill="#8b8f98">t.me/HeartedWhyMe</tspan></text>
-<text x="900.0" y="875.5" class="ln" text-anchor="end" style="animation-delay:2.75s"><tspan fill="#8b8f98">updated 2026-11-29 01:09 msk</tspan></text>
+<text x="900.0" y="875.5" class="ln" text-anchor="end" style="animation-delay:2.75s"><tspan fill="#8b8f98">updated 2026-11-29 14:58 msk</tspan></text>
 </svg>
